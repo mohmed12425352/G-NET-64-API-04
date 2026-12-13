@@ -39,3 +39,27 @@ Accept: application/json
 ### Get all types
 GET {{UrbanCart.API_HostAddress}}/api/products/types
 Accept: application/json
+
+### Create or Update Basket (Redis)
+POST {{UrbanCart.API_HostAddress}}/api/baskets
+Content-Type: application/json
+
+{
+  "id": "basket1",
+  "items": [
+    {
+      "id": 1,
+      "productName": "Classic White T-Shirt",
+      "pictureUrl": "images/products/ClassicWhiteTShirt.jpeg",
+      "price": 120,
+      "quantity": 2
+    }
+  ]
+}
+
+### Get Basket by Id
+GET {{UrbanCart.API_HostAddress}}/api/baskets?id=basket1
+Accept: application/json
+
+### Delete Basket
+DELETE {{UrbanCart.API_HostAddress}}/api/baskets?id=basket1

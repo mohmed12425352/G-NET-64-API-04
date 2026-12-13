@@ -11,6 +11,8 @@ namespace UrbanCart.Application
             services.AddAutoMapper(typeof(ApplicationServicesRegistration).Assembly);
 
             services.AddScoped<IProductService, ProductService>();
+            services.AddScoped<IBasketService, BasketService>();
+            services.AddScoped<ICacheService, CacheService>();
             return services;
         }
     }

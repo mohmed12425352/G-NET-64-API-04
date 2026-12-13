@@ -1,3 +1,4 @@
+using UrbanCart.API.Attributes;
 ﻿using UrbanCart.Application.Common;
 using UrbanCart.Application.Contracts;
 using UrbanCart.Application.DTOs.Product;
@@ -8,6 +9,7 @@ namespace UrbanCart.API.Controllers
     public class ProductsController(IProductService productService) : ApiBaseController
     {
         [HttpGet]
+        [RedisCache(100)]
         [ProducesResponseType(typeof(PaginatedResult<ProductDto>), StatusCodes.Status200OK)]
         public async Task<ActionResult<PaginatedResult<ProductDto>>> GetAllProducts([FromQuery] ProductQueryParams queryParams, CancellationToken cancellationToken)
         {
