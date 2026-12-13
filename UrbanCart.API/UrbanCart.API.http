@@ -1,0 +1,41 @@
+@UrbanCart.API_HostAddress = http://localhost:5102
+
+### Get all products (default pagination)
+GET {{UrbanCart.API_HostAddress}}/api/products
+Accept: application/json
+
+### Get product by id (Criteria + Includes)
+GET {{UrbanCart.API_HostAddress}}/api/products/1
+Accept: application/json
+
+### Filter products by BrandId
+GET {{UrbanCart.API_HostAddress}}/api/products?brandId=1
+Accept: application/json
+
+### Filter products by TypeId
+GET {{UrbanCart.API_HostAddress}}/api/products?typeId=1
+Accept: application/json
+
+### Filter products by BrandId and TypeId
+GET {{UrbanCart.API_HostAddress}}/api/products?brandId=2&typeId=1
+Accept: application/json
+
+### Search products by Name
+GET {{UrbanCart.API_HostAddress}}/api/products?searchValue=Jacket
+Accept: application/json
+
+### Sort products by Price Descending
+GET {{UrbanCart.API_HostAddress}}/api/products?sort=PriceDesc
+Accept: application/json
+
+### Pagination (pageIndex = 2, pageSize = 5)
+GET {{UrbanCart.API_HostAddress}}/api/products?pageIndex=2&pageSize=5
+Accept: application/json
+
+### Get all brands
+GET {{UrbanCart.API_HostAddress}}/api/products/brands
+Accept: application/json
+
+### Get all types
+GET {{UrbanCart.API_HostAddress}}/api/products/types
+Accept: application/json
