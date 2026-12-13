@@ -12,7 +12,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\UrbanCart.Application\UrbanCart.Application.csproj" />
+    <ProjectReference Include="..\UrbanCart.Domain\UrbanCart.Domain.csproj" />
   </ItemGroup>
 
 </Project>
