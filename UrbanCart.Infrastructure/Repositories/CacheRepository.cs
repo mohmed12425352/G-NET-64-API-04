@@ -12,12 +12,16 @@ namespace UrbanCart.Infrastructure.Repositories
         }
         public async Task<string?> GetAsync(string cacheKey, CancellationToken cancellationToken = default)
         {
-            var value = await _database.StringGetAsync(cacheKey);
+            cancellationToken.ThrowIfCancellationRequested();
+            var value = await _database.StringGetAsync(cacheKey).WaitAsync(cancellationToken);
             return value.IsNullOrEmpty ? null : value.ToString();
         }
 
         public Task SetAsync(string cacheKey, string cacheValue, TimeSpan timeToLive, CancellationToken cancellationToken = default)
-            => _database.StringSetAsync(cacheKey, cacheValue, timeToLive);
+        {
+            cancellationToken.ThrowIfCancellationRequested();
+            return _database.StringSetAsync(cacheKey, cacheValue, timeToLive).WaitAsync(cancellationToken);
+        }
     }
 
 }

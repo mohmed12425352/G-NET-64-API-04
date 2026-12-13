@@ -30,8 +30,9 @@ namespace UrbanCart.API
             }).AddJwtBearer(options =>
             {
                 var jwtKey = builder.Configuration["Jwt:Key"]
-                    ?? Environment.GetEnvironmentVariable("URBANCART_JWT_KEY")
-                    ?? "UrbanCart_Dev_Signing_Key_Change_In_Production_2026!";
+                    ?? Environment.GetEnvironmentVariable("URBANCART_JWT_KEY");
+                if (string.IsNullOrWhiteSpace(jwtKey))
+                    throw new InvalidOperationException("JWT signing key is not configured. Set Jwt:Key or URBANCART_JWT_KEY.");
                 options.TokenValidationParameters = new TokenValidationParameters
                 {
                     ValidateIssuer = !string.IsNullOrWhiteSpace(builder.Configuration["Jwt:Issuer"]),
