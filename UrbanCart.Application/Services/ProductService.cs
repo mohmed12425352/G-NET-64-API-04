@@ -40,7 +40,7 @@ namespace UrbanCart.Application.Services
             var products = await repo.GetAllAsync(new ProductWithBrandAndTypeSpecifications(queryParams), cancellationToken);
             var data = _mapper.Map<IReadOnlyList<ProductDto>>(products);
             var countSpec = new ProductCountSpecifications(queryParams);
-            var countOfAllProducts = await repo.CountAsync(countSpec);
+            var countOfAllProducts = await repo.CountAsync(countSpec, cancellationToken);
             return Result<PaginatedResult<ProductDto>>.Ok(new PaginatedResult<ProductDto>(queryParams.pageIndex, queryParams.PageSize, countOfAllProducts, data));
         }
 

@@ -10,7 +10,12 @@
 
         private const int DefaultPageSize = 5;
         private const int MaxPageSize = 10;
-        public int pageIndex { get; set; } = 1;
+        private int _pageIndex = 1;
+        public int pageIndex
+        {
+            get => _pageIndex;
+            set => _pageIndex = value < 1 ? 1 : value;
+        }
 
         private int _pageSize = DefaultPageSize;
         public int PageSize

@@ -1,0 +1,106 @@
+[
+  {
+    "Name": "Classic White T-Shirt",
+    "Description": "Comfortable cotton classic white t-shirt.",
+    "PictureUrl": "images/products/ClassicWhiteTShirt.jpeg",
+    "Price": 120,
+    "BrandId": 1,
+    "TypeId": 1
+  },
+  {
+    "Name": "Slim Fit Jeans",
+    "Description": "Modern slim fit denim jeans.",
+    "PictureUrl": "images/products/SlimFitJeans.jpg",
+    "Price": 350,
+    "BrandId": 2,
+    "TypeId": 2
+  },
+  {
+    "Name": "Denim Jacket",
+    "Description": "Stylish classic denim jacket.",
+    "PictureUrl": "images/products/DenimJacket.jpg",
+    "Price": 500,
+    "BrandId": 2,
+    "TypeId": 3
+  },
+  {
+    "Name": "Cotton Hoodie",
+    "Description": "Warm everyday cotton hoodie.",
+    "PictureUrl": "images/products/CottonHoodie.jpg",
+    "Price": 400,
+    "BrandId": 3,
+    "TypeId": 1
+  },
+  {
+    "Name": "Formal Blazer",
+    "Description": "Tailored formal blazer.",
+    "PictureUrl": "images/products/FormalBlazer.jpg",
+    "Price": 850,
+    "BrandId": 4,
+    "TypeId": 3
+  },
+  {
+    "Name": "Summer Floral Dress",
+    "Description": "Lightweight summer floral dress.",
+    "PictureUrl": "images/products/SummerFloralDress.jpg",
+    "Price": 450,
+    "BrandId": 5,
+    "TypeId": 3
+  },
+  {
+    "Name": "Men's Leather Jacket",
+    "Description": "Premium leather jacket.",
+    "PictureUrl": "images/products/MensLeatherJacket.jpg",
+    "Price": 1200,
+    "BrandId": 6,
+    "TypeId": 3
+  },
+  {
+    "Name": "Casual Sneakers",
+    "Description": "Lightweight casual sneakers.",
+    "PictureUrl": "images/products/CasualSneakers.jpg",
+    "Price": 600,
+    "BrandId": 3,
+    "TypeId": 4
+  },
+  {
+    "Name": "Classic Black Dress Pants",
+    "Description": "Tailored black dress pants.",
+    "PictureUrl": "images/products/ClassicBlackDressPants.jpg",
+    "Price": 400,
+    "BrandId": 1,
+    "TypeId": 2
+  },
+  {
+    "Name": "Knitted Sweater",
+    "Description": "Soft knitted sweater.",
+    "PictureUrl": "images/products/KnittedSweater.jpg",
+    "Price": 380,
+    "BrandId": 2,
+    "TypeId": 1
+  },
+  {
+    "Name": "Men's Polo Shirt",
+    "Description": "Classic fit polo shirt.",
+    "PictureUrl": "images/products/MensPoloShirt.jpg",
+    "Price": 200,
+    "BrandId": 4,
+    "TypeId": 1
+  },
+  {
+    "Name": "Women's Trench Coat",
+    "Description": "Elegant trench coat.",
+    "PictureUrl": "images/products/WomensTrenchCoat.jpeg",
+    "Price": 950,
+    "BrandId": 5,
+    "TypeId": 3
+  },
+  {
+    "Name": "Wool Scarf",
+    "Description": "Warm wool scarf.",
+    "PictureUrl": "images/products/WoolScarf.jpg",
+    "Price": 150,
+    "BrandId": 2,
+    "TypeId": 4
+  }
+]
